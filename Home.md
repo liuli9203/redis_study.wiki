@@ -3,6 +3,6 @@ Welcome to the redis_study wiki!
 
 # Navigation
 * [C99 语言基础](https://github.com/liuli9203/redis_study/wiki/C_basics)
-* Redis 事件驱动框架
+* [Redis 事件驱动框架](https://github.com/liuli9203/redis_study/wiki/Reactor_based_Event_Framework)
 
 # To Do List
