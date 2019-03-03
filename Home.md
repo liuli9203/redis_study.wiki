@@ -2,7 +2,7 @@ Welcome to the redis_study wiki!
 # Introduction
 
 # Navigation
-* C 语言基础
+* [C99 语言基础](https://github.com/liuli9203/redis_study/wiki/C_basics)
 * Redis 事件驱动框架
 
 # To Do List
