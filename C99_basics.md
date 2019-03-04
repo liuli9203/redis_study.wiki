@@ -11,8 +11,17 @@
 * `auto : `
 * `register : `
 
+## Standard Library
+* `memset(dest, val, len)  内存值初始化`
+* `atomicSet(var,value)    原子赋值操作`
+* `size_t malloc_size(const void *ptr); /* Returns size of given ptr */`
+* `free(void *) `
 
 # Callback 函数语法
+
+# C 多线程
+* `int pthread_mutex_init(pthread_mutex_t * __restrict, const pthread_mutexattr_t * _Nullable __restrict)  互斥锁初始化`
+* 
 
 # 附录
 * [C99标准草案](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf)
