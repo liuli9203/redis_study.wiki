@@ -26,7 +26,10 @@
 # C 多线程
 * `int pthread_mutex_init(pthread_mutex_t * __restrict, const pthread_mutexattr_t * _Nullable __restrict)  互斥锁初始化`
 * 
+# C 信号量
+posix
 
 # 附录
 * [C99标准草案](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf)
+* [信号量 signal](https://blog.csdn.net/u011068702/article/details/54602566)
 
