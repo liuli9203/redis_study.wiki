@@ -16,6 +16,10 @@
 * `atomicSet(var,value)    原子赋值操作`
 * `size_t malloc_size(const void *ptr); /* Returns size of given ptr */`
 * `free(void *) `
+### 堆内存申请
+* `void *malloc(size_t num_bytes) 申请 num_bytes 大小的堆内存空间，返回 void* 空指针`
+* `void *calloc(size_t n, size_t size) 申请 n*size 大小的堆内存空间，堆内存初始化为0，返回 void* 空指针`
+* `void *realloc(void *ptr, size_t new_num_bytes) 对基址为 *ptr 的堆内存对象进行空间扩容到 new_num_bytes，扩容前后的内存地址可能会改变`
 
 # Callback 函数语法
 
