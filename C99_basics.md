@@ -29,6 +29,10 @@
 # C 信号量
 posix
 
+# C 网络编程
+* [socket 套接字](https://www.cnblogs.com/uestc-mm/p/7630145.html)
+* [fcntl 文件描述符状态控制: 如异步非阻塞等](https://blog.csdn.net/ctthuangcheng/article/details/9459535)
+
 # 附录
 * [C99标准草案](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf)
 * [信号量 signal](https://blog.csdn.net/u011068702/article/details/54602566)
